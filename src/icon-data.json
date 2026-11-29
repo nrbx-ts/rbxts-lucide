@@ -2368,20 +2368,20 @@
 		"libraryId": 137567420673387
 	},
 	{
-		"libraryId": 82122664930968,
 		"id": "balcony",
 		"title": "Balcony",
 		"assetId": 120241669675170,
 		"uri": "rbxassetid://120241669675170",
-		"contributors": "AJAyanbisi, karsa-mistmere"
+		"contributors": "AJAyanbisi, karsa-mistmere",
+		"libraryId": 82122664930968
 	},
 	{
-		"libraryId": 129316235256770,
 		"id": "balcony-fill",
 		"title": "BalconyFill",
 		"assetId": 82235193174514,
 		"uri": "rbxassetid://82235193174514",
-		"contributors": "AJAyanbisi, karsa-mistmere"
+		"contributors": "AJAyanbisi, karsa-mistmere",
+		"libraryId": 129316235256770
 	},
 	{
 		"id": "ball-wave",
@@ -2568,6 +2568,22 @@
 		"libraryId": 136353070482087
 	},
 	{
+		"libraryId": 99699983081085,
+		"id": "baseball",
+		"title": "Baseball",
+		"assetId": 73344575691295,
+		"uri": "rbxassetid://73344575691295",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 133566455282695,
+		"id": "baseball-fill",
+		"title": "BaseballFill",
+		"assetId": 135166417399385,
+		"uri": "rbxassetid://135166417399385",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
 		"id": "baseline",
 		"title": "Baseline",
 		"assetId": 94456888066825,
@@ -2582,6 +2598,22 @@
 		"uri": "rbxassetid://112730884038285",
 		"contributors": "ericfennis",
 		"libraryId": 83246571240506
+	},
+	{
+		"libraryId": 88090772390924,
+		"id": "basketball",
+		"title": "Basketball",
+		"assetId": 84037948785937,
+		"uri": "rbxassetid://84037948785937",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 77995062500411,
+		"id": "basketball-fill",
+		"title": "BasketballFill",
+		"assetId": 131369338727180,
+		"uri": "rbxassetid://131369338727180",
+		"contributors": "danielbayley, karsa-mistmere"
 	},
 	{
 		"id": "bath",
@@ -2726,6 +2758,22 @@
 		"uri": "rbxassetid://77899505203171",
 		"contributors": "Kaladii, ericfennis, jguddas",
 		"libraryId": 134411551765087
+	},
+	{
+		"libraryId": 135042760345000,
+		"id": "beach-ball",
+		"title": "BeachBall",
+		"assetId": 96596862519084,
+		"uri": "rbxassetid://96596862519084",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 137833496630552,
+		"id": "beach-ball-fill",
+		"title": "BeachBallFill",
+		"assetId": 109474688887773,
+		"uri": "rbxassetid://109474688887773",
+		"contributors": "danielbayley, karsa-mistmere"
 	},
 	{
 		"id": "beaker",
@@ -4104,6 +4152,22 @@
 		"libraryId": 121918989828911
 	},
 	{
+		"libraryId": 88555868313342,
+		"id": "bowling",
+		"title": "Bowling",
+		"assetId": 105273939826965,
+		"uri": "rbxassetid://105273939826965",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 129685506515410,
+		"id": "bowling-fill",
+		"title": "BowlingFill",
+		"assetId": 96010245539807,
+		"uri": "rbxassetid://96010245539807",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
 		"id": "box",
 		"title": "Box",
 		"assetId": 138711907777267,
@@ -4168,20 +4232,20 @@
 		"libraryId": 139493147890379
 	},
 	{
-		"libraryId": 130559022380083,
 		"id": "boxing-glove",
 		"title": "BoxingGlove",
 		"assetId": 119297378931818,
 		"uri": "rbxassetid://119297378931818",
-		"contributors": "rrod497"
+		"contributors": "rrod497",
+		"libraryId": 130559022380083
 	},
 	{
-		"libraryId": 115655735722528,
 		"id": "boxing-glove-fill",
 		"title": "BoxingGloveFill",
 		"assetId": 104485950981400,
 		"uri": "rbxassetid://104485950981400",
-		"contributors": "rrod497"
+		"contributors": "rrod497",
+		"libraryId": 115655735722528
 	},
 	{
 		"id": "braces",
@@ -6504,20 +6568,20 @@
 		"libraryId": 117876907873263
 	},
 	{
-		"libraryId": 75530977031826,
 		"id": "chevrons-down-up-offset",
 		"title": "ChevronsDownUpOffset",
 		"assetId": 136475369111158,
 		"uri": "rbxassetid://136475369111158",
-		"contributors": "rrod497, PeterlitsZo, mittalyashu, ericfennis"
+		"contributors": "rrod497, PeterlitsZo, mittalyashu, ericfennis",
+		"libraryId": 75530977031826
 	},
 	{
-		"libraryId": 74886005617752,
 		"id": "chevrons-down-up-offset-fill",
 		"title": "ChevronsDownUpOffsetFill",
 		"assetId": 125202635565126,
 		"uri": "rbxassetid://125202635565126",
-		"contributors": "rrod497, PeterlitsZo, mittalyashu, ericfennis"
+		"contributors": "rrod497, PeterlitsZo, mittalyashu, ericfennis",
+		"libraryId": 74886005617752
 	},
 	{
 		"id": "chevrons-from-axis-dashed-horizontal",
@@ -6664,20 +6728,20 @@
 		"libraryId": 89903569041768
 	},
 	{
-		"libraryId": 81737127419276,
 		"id": "chevrons-right-left-offset",
 		"title": "ChevronsRightLeftOffset",
 		"assetId": 137697122573472,
 		"uri": "rbxassetid://137697122573472",
-		"contributors": "rrod497, karsa-mistmere"
+		"contributors": "rrod497, karsa-mistmere",
+		"libraryId": 81737127419276
 	},
 	{
-		"libraryId": 71801412540966,
 		"id": "chevrons-right-left-offset-fill",
 		"title": "ChevronsRightLeftOffsetFill",
 		"assetId": 82767830468434,
 		"uri": "rbxassetid://82767830468434",
-		"contributors": "rrod497, karsa-mistmere"
+		"contributors": "rrod497, karsa-mistmere",
+		"libraryId": 71801412540966
 	},
 	{
 		"id": "chevrons-to-axis-dashed-horizontal",
@@ -13960,6 +14024,38 @@
 		"libraryId": 110779807124101
 	},
 	{
+		"libraryId": 73558672447297,
+		"id": "football",
+		"title": "Football",
+		"assetId": 130416157023313,
+		"uri": "rbxassetid://130416157023313",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 71239162953540,
+		"id": "football-fill",
+		"title": "FootballFill",
+		"assetId": 91053699045527,
+		"uri": "rbxassetid://91053699045527",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 82478306305977,
+		"id": "football-helmet",
+		"title": "FootballHelmet",
+		"assetId": 89996800034929,
+		"uri": "rbxassetid://89996800034929",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 103721529175775,
+		"id": "football-helmet-fill",
+		"title": "FootballHelmetFill",
+		"assetId": 127031782554325,
+		"uri": "rbxassetid://127031782554325",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
 		"id": "footprints",
 		"title": "Footprints",
 		"assetId": 87820687046112,
@@ -14886,6 +14982,22 @@
 		"uri": "rbxassetid://94592859162960",
 		"contributors": "guillermo-angeles, jguddas",
 		"libraryId": 83504474604381
+	},
+	{
+		"libraryId": 113145235338040,
+		"id": "golf-ball",
+		"title": "GolfBall",
+		"assetId": 112425334510646,
+		"uri": "rbxassetid://112425334510646",
+		"contributors": "alexrefshauge, karsa-mistmere"
+	},
+	{
+		"libraryId": 100483655953183,
+		"id": "golf-ball-fill",
+		"title": "GolfBallFill",
+		"assetId": 94481083349851,
+		"uri": "rbxassetid://94481083349851",
+		"contributors": "alexrefshauge, karsa-mistmere"
 	},
 	{
 		"id": "gpu",
@@ -16294,6 +16406,22 @@
 		"uri": "rbxassetid://129698431262871",
 		"contributors": "karsa-mistmere",
 		"libraryId": 97339462762113
+	},
+	{
+		"libraryId": 129940943160992,
+		"id": "ice-skate",
+		"title": "IceSkate",
+		"assetId": 103402392144047,
+		"uri": "rbxassetid://103402392144047",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 110053223908329,
+		"id": "ice-skate-fill",
+		"title": "IceSkateFill",
+		"assetId": 81232807391282,
+		"uri": "rbxassetid://81232807391282",
+		"contributors": "danielbayley, karsa-mistmere"
 	},
 	{
 		"id": "id-card",
@@ -19064,20 +19192,20 @@
 		"libraryId": 77498668823328
 	},
 	{
-		"libraryId": 74151802003996,
 		"id": "mail-send",
 		"title": "MailSend",
 		"assetId": 101402246335820,
 		"uri": "rbxassetid://101402246335820",
-		"contributors": "$extends:mail"
+		"contributors": "$extends:mail",
+		"libraryId": 74151802003996
 	},
 	{
-		"libraryId": 71753262137384,
 		"id": "mail-send-fill",
 		"title": "MailSendFill",
 		"assetId": 129032110804761,
 		"uri": "rbxassetid://129032110804761",
-		"contributors": "$extends:mail"
+		"contributors": "$extends:mail",
+		"libraryId": 71753262137384
 	},
 	{
 		"id": "mail-warning",
@@ -26712,6 +26840,22 @@
 		"libraryId": 73177562816376
 	},
 	{
+		"libraryId": 139111302231316,
+		"id": "shuttlecock",
+		"title": "Shuttlecock",
+		"assetId": 97323279620467,
+		"uri": "rbxassetid://97323279620467",
+		"contributors": "karsa-mistmere, felipeajzanetti"
+	},
+	{
+		"libraryId": 126197064418172,
+		"id": "shuttlecock-fill",
+		"title": "ShuttlecockFill",
+		"assetId": 132205514175004,
+		"uri": "rbxassetid://132205514175004",
+		"contributors": "karsa-mistmere, felipeajzanetti"
+	},
+	{
 		"id": "sigma",
 		"title": "Sigma",
 		"assetId": 111732103181377,
@@ -29584,148 +29728,148 @@
 		"libraryId": 96604435880080
 	},
 	{
-		"libraryId": 103237288086198,
 		"id": "square-text-align-bottom-center",
 		"title": "SquareTextAlignBottomCenter",
 		"assetId": 79344231476097,
 		"uri": "rbxassetid://79344231476097",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 103237288086198
 	},
 	{
-		"libraryId": 134214083411313,
 		"id": "square-text-align-bottom-center-fill",
 		"title": "SquareTextAlignBottomCenterFill",
 		"assetId": 116582493512190,
 		"uri": "rbxassetid://116582493512190",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 134214083411313
 	},
 	{
-		"libraryId": 129198199879968,
 		"id": "square-text-align-bottom-left",
 		"title": "SquareTextAlignBottomLeft",
 		"assetId": 87268193969004,
 		"uri": "rbxassetid://87268193969004",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 129198199879968
 	},
 	{
-		"libraryId": 81279115831398,
 		"id": "square-text-align-bottom-left-fill",
 		"title": "SquareTextAlignBottomLeftFill",
 		"assetId": 105410222892799,
 		"uri": "rbxassetid://105410222892799",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 81279115831398
 	},
 	{
-		"libraryId": 124096828723183,
 		"id": "square-text-align-bottom-right",
 		"title": "SquareTextAlignBottomRight",
 		"assetId": 94354399501623,
 		"uri": "rbxassetid://94354399501623",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 124096828723183
 	},
 	{
-		"libraryId": 139322337567709,
 		"id": "square-text-align-bottom-right-fill",
 		"title": "SquareTextAlignBottomRightFill",
 		"assetId": 82328127175224,
 		"uri": "rbxassetid://82328127175224",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 139322337567709
 	},
 	{
-		"libraryId": 127750156778998,
 		"id": "square-text-align-middle-center",
 		"title": "SquareTextAlignMiddleCenter",
 		"assetId": 111507776041436,
 		"uri": "rbxassetid://111507776041436",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 127750156778998
 	},
 	{
-		"libraryId": 127230412973119,
 		"id": "square-text-align-middle-center-fill",
 		"title": "SquareTextAlignMiddleCenterFill",
 		"assetId": 73151982679021,
 		"uri": "rbxassetid://73151982679021",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 127230412973119
 	},
 	{
-		"libraryId": 112031142738248,
 		"id": "square-text-align-middle-left",
 		"title": "SquareTextAlignMiddleLeft",
 		"assetId": 73995027303086,
 		"uri": "rbxassetid://73995027303086",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 112031142738248
 	},
 	{
-		"libraryId": 116354410050927,
 		"id": "square-text-align-middle-left-fill",
 		"title": "SquareTextAlignMiddleLeftFill",
 		"assetId": 122502901212061,
 		"uri": "rbxassetid://122502901212061",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 116354410050927
 	},
 	{
-		"libraryId": 133469120367651,
 		"id": "square-text-align-middle-right",
 		"title": "SquareTextAlignMiddleRight",
 		"assetId": 94944532205585,
 		"uri": "rbxassetid://94944532205585",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 133469120367651
 	},
 	{
-		"libraryId": 77671396250779,
 		"id": "square-text-align-middle-right-fill",
 		"title": "SquareTextAlignMiddleRightFill",
 		"assetId": 105547340534093,
 		"uri": "rbxassetid://105547340534093",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 77671396250779
 	},
 	{
-		"libraryId": 95875819520433,
 		"id": "square-text-align-top-center",
 		"title": "SquareTextAlignTopCenter",
 		"assetId": 120243026329599,
 		"uri": "rbxassetid://120243026329599",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 95875819520433
 	},
 	{
-		"libraryId": 87525072518388,
 		"id": "square-text-align-top-center-fill",
 		"title": "SquareTextAlignTopCenterFill",
 		"assetId": 127836623514839,
 		"uri": "rbxassetid://127836623514839",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 87525072518388
 	},
 	{
-		"libraryId": 110563591098899,
 		"id": "square-text-align-top-left",
 		"title": "SquareTextAlignTopLeft",
 		"assetId": 87335817806058,
 		"uri": "rbxassetid://87335817806058",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 110563591098899
 	},
 	{
-		"libraryId": 102950691105881,
 		"id": "square-text-align-top-left-fill",
 		"title": "SquareTextAlignTopLeftFill",
 		"assetId": 80836776134491,
 		"uri": "rbxassetid://80836776134491",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 102950691105881
 	},
 	{
-		"libraryId": 134142764436177,
 		"id": "square-text-align-top-right",
 		"title": "SquareTextAlignTopRight",
 		"assetId": 136786197863267,
 		"uri": "rbxassetid://136786197863267",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 134142764436177
 	},
 	{
-		"libraryId": 92165865553638,
 		"id": "square-text-align-top-right-fill",
 		"title": "SquareTextAlignTopRightFill",
 		"assetId": 93521391952214,
 		"uri": "rbxassetid://93521391952214",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 92165865553638
 	},
 	{
 		"id": "square-text-fill",
@@ -29896,36 +30040,36 @@
 		"libraryId": 137151357928736
 	},
 	{
-		"libraryId": 71425792053683,
 		"id": "stairs-arrow-down-left",
 		"title": "StairsArrowDownLeft",
 		"assetId": 98880812531776,
 		"uri": "rbxassetid://98880812531776",
-		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere"
+		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere",
+		"libraryId": 71425792053683
 	},
 	{
-		"libraryId": 103572098108318,
 		"id": "stairs-arrow-down-left-fill",
 		"title": "StairsArrowDownLeftFill",
 		"assetId": 130052044381061,
 		"uri": "rbxassetid://130052044381061",
-		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere"
+		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere",
+		"libraryId": 103572098108318
 	},
 	{
-		"libraryId": 72396480857307,
 		"id": "stairs-arrow-up-right",
 		"title": "StairsArrowUpRight",
 		"assetId": 81847586611169,
 		"uri": "rbxassetid://81847586611169",
-		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere"
+		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere",
+		"libraryId": 72396480857307
 	},
 	{
-		"libraryId": 117591988536450,
 		"id": "stairs-arrow-up-right-fill",
 		"title": "StairsArrowUpRightFill",
 		"assetId": 113030221455236,
 		"uri": "rbxassetid://113030221455236",
-		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere"
+		"contributors": "danielbayley, darrel1925, ericfennis, karsamistmere",
+		"libraryId": 117591988536450
 	},
 	{
 		"id": "stamp",
@@ -30824,6 +30968,22 @@
 		"libraryId": 83238417512606
 	},
 	{
+		"libraryId": 71155936373583,
+		"id": "table-tennis",
+		"title": "TableTennis",
+		"assetId": 72931666046481,
+		"uri": "rbxassetid://72931666046481",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 118618716057036,
+		"id": "table-tennis-fill",
+		"title": "TableTennisFill",
+		"assetId": 86570733951855,
+		"uri": "rbxassetid://86570733951855",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
 		"id": "tablet",
 		"title": "Tablet",
 		"assetId": 103736240328547,
@@ -31062,6 +31222,22 @@
 		"uri": "rbxassetid://117386093852713",
 		"contributors": "karsa-mistmere",
 		"libraryId": 81552641122871
+	},
+	{
+		"libraryId": 118698130165695,
+		"id": "tennis-ball",
+		"title": "TennisBall",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "danielbayley, karsa-mistmere"
+	},
+	{
+		"libraryId": 90871694763975,
+		"id": "tennis-ball-fill",
+		"title": "TennisBallFill",
+		"assetId": 84388836676775,
+		"uri": "rbxassetid://84388836676775",
+		"contributors": "danielbayley, karsa-mistmere"
 	},
 	{
 		"id": "tent",
