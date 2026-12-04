@@ -4696,36 +4696,36 @@
 		"libraryId": 74783154317608
 	},
 	{
-		"libraryId": 130418894816012,
 		"id": "bug-stop",
 		"title": "BugStop",
 		"assetId": 121569765830815,
 		"uri": "rbxassetid://121569765830815",
-		"contributors": "danielbayley, jamiemlaw, rrod497"
+		"contributors": "danielbayley, jamiemlaw, rrod497",
+		"libraryId": 130418894816012
 	},
 	{
-		"libraryId": 84218902249253,
 		"id": "bug-stop-fill",
 		"title": "BugStopFill",
 		"assetId": 140183575176502,
 		"uri": "rbxassetid://140183575176502",
-		"contributors": "danielbayley, jamiemlaw, rrod497"
+		"contributors": "danielbayley, jamiemlaw, rrod497",
+		"libraryId": 84218902249253
 	},
 	{
-		"libraryId": 106554774201170,
 		"id": "bug-x",
 		"title": "BugX",
 		"assetId": 107466681621569,
 		"uri": "rbxassetid://107466681621569",
-		"contributors": "danielbayley, jamiemlaw, rrod497"
+		"contributors": "danielbayley, jamiemlaw, rrod497",
+		"libraryId": 106554774201170
 	},
 	{
-		"libraryId": 70642218274576,
 		"id": "bug-x-fill",
 		"title": "BugXFill",
 		"assetId": 106029332709874,
 		"uri": "rbxassetid://106029332709874",
-		"contributors": "danielbayley, jamiemlaw, rrod497"
+		"contributors": "danielbayley, jamiemlaw, rrod497",
+		"libraryId": 70642218274576
 	},
 	{
 		"id": "building",
@@ -15320,52 +15320,52 @@
 		"libraryId": 99459710706834
 	},
 	{
-		"libraryId": 94208896842370,
 		"id": "grid-lines",
 		"title": "GridLines",
 		"assetId": 133806093446314,
 		"uri": "rbxassetid://133806093446314",
-		"contributors": "$extends:grid-3x3, anindosarker, danielbayley"
+		"contributors": "$extends:grid-3x3, anindosarker, danielbayley",
+		"libraryId": 94208896842370
 	},
 	{
-		"libraryId": 113651408130570,
 		"id": "grid-lines-fill",
 		"title": "GridLinesFill",
 		"assetId": 130689892787202,
 		"uri": "rbxassetid://130689892787202",
-		"contributors": "$extends:grid-3x3, anindosarker, danielbayley"
+		"contributors": "$extends:grid-3x3, anindosarker, danielbayley",
+		"libraryId": 113651408130570
 	},
 	{
-		"libraryId": 93264481273670,
 		"id": "grid-lines-horizontal",
 		"title": "GridLinesHorizontal",
 		"assetId": 78654982858099,
 		"uri": "rbxassetid://78654982858099",
-		"contributors": "$extends:rows-3, anindosarker"
+		"contributors": "$extends:rows-3, anindosarker",
+		"libraryId": 93264481273670
 	},
 	{
-		"libraryId": 92170996854685,
 		"id": "grid-lines-horizontal-fill",
 		"title": "GridLinesHorizontalFill",
 		"assetId": 128682856810825,
 		"uri": "rbxassetid://128682856810825",
-		"contributors": "$extends:rows-3, anindosarker"
+		"contributors": "$extends:rows-3, anindosarker",
+		"libraryId": 92170996854685
 	},
 	{
-		"libraryId": 136730035636057,
 		"id": "grid-lines-vertical",
 		"title": "GridLinesVertical",
 		"assetId": 103411508246687,
 		"uri": "rbxassetid://103411508246687",
-		"contributors": "$extends:columns-3, anindosarker"
+		"contributors": "$extends:columns-3, anindosarker",
+		"libraryId": 136730035636057
 	},
 	{
-		"libraryId": 75433071631644,
 		"id": "grid-lines-vertical-fill",
 		"title": "GridLinesVerticalFill",
 		"assetId": 138869085306409,
 		"uri": "rbxassetid://138869085306409",
-		"contributors": "$extends:columns-3, anindosarker"
+		"contributors": "$extends:columns-3, anindosarker",
+		"libraryId": 75433071631644
 	},
 	{
 		"id": "grip",
@@ -15720,20 +15720,20 @@
 		"libraryId": 138750157222312
 	},
 	{
-		"libraryId": 82233340438333,
 		"id": "hands-folded",
 		"title": "HandsFolded",
 		"assetId": 111115730882371,
 		"uri": "rbxassetid://111115730882371",
-		"contributors": "jamiemlaw, karsa-mistmere, ericfennis"
+		"contributors": "jamiemlaw, karsa-mistmere, ericfennis",
+		"libraryId": 82233340438333
 	},
 	{
-		"libraryId": 127779579363480,
 		"id": "hands-folded-fill",
 		"title": "HandsFoldedFill",
 		"assetId": 90909459103466,
 		"uri": "rbxassetid://90909459103466",
-		"contributors": "jamiemlaw, karsa-mistmere, ericfennis"
+		"contributors": "jamiemlaw, karsa-mistmere, ericfennis",
+		"libraryId": 127779579363480
 	},
 	{
 		"id": "handshake",
@@ -16496,20 +16496,20 @@
 		"libraryId": 118236646851156
 	},
 	{
-		"libraryId": 99210292698141,
 		"id": "house-plus-center",
 		"title": "HousePlusCenter",
 		"assetId": 138614933751214,
 		"uri": "rbxassetid://138614933751214",
-		"contributors": "$extends:house, akinshaywai"
+		"contributors": "$extends:house, akinshaywai",
+		"libraryId": 99210292698141
 	},
 	{
-		"libraryId": 89359300787062,
 		"id": "house-plus-center-fill",
 		"title": "HousePlusCenterFill",
 		"assetId": 78852992173766,
 		"uri": "rbxassetid://78852992173766",
-		"contributors": "$extends:house, akinshaywai"
+		"contributors": "$extends:house, akinshaywai",
+		"libraryId": 89359300787062
 	},
 	{
 		"id": "house-plus-fill",
@@ -21896,36 +21896,36 @@
 		"libraryId": 118601532607878
 	},
 	{
-		"libraryId": 71305244352594,
 		"id": "navigation-vertical",
 		"title": "NavigationVertical",
 		"assetId": 77312857680614,
 		"uri": "rbxassetid://77312857680614",
-		"contributors": "colebemis"
+		"contributors": "colebemis",
+		"libraryId": 71305244352594
 	},
 	{
-		"libraryId": 105640071049899,
 		"id": "navigation-vertical-fill",
 		"title": "NavigationVerticalFill",
 		"assetId": 112928903537201,
 		"uri": "rbxassetid://112928903537201",
-		"contributors": "colebemis"
+		"contributors": "colebemis",
+		"libraryId": 105640071049899
 	},
 	{
-		"libraryId": 89129167976128,
 		"id": "navigation-vertical-off",
 		"title": "NavigationVerticalOff",
 		"assetId": 134527296390236,
 		"uri": "rbxassetid://134527296390236",
-		"contributors": "karsa-mistmere, ericfennis"
+		"contributors": "karsa-mistmere, ericfennis",
+		"libraryId": 89129167976128
 	},
 	{
-		"libraryId": 74626118124961,
 		"id": "navigation-vertical-off-fill",
 		"title": "NavigationVerticalOffFill",
 		"assetId": 91832101931492,
 		"uri": "rbxassetid://91832101931492",
-		"contributors": "karsa-mistmere, ericfennis"
+		"contributors": "karsa-mistmere, ericfennis",
+		"libraryId": 74626118124961
 	},
 	{
 		"id": "nepali-rupee",
@@ -24992,20 +24992,20 @@
 		"libraryId": 110913952214550
 	},
 	{
-		"libraryId": 126321174917006,
 		"id": "rectangle-vertical-arrow-down",
 		"title": "RectangleVerticalArrowDown",
 		"assetId": 120515352375249,
 		"uri": "rbxassetid://120515352375249",
-		"contributors": "tallneil"
+		"contributors": "tallneil",
+		"libraryId": 126321174917006
 	},
 	{
-		"libraryId": 102832466516457,
 		"id": "rectangle-vertical-arrow-down-fill",
 		"title": "RectangleVerticalArrowDownFill",
 		"assetId": 96960723647934,
 		"uri": "rbxassetid://96960723647934",
-		"contributors": "tallneil"
+		"contributors": "tallneil",
+		"libraryId": 102832466516457
 	},
 	{
 		"id": "rectangle-vertical-fill",
@@ -33960,20 +33960,20 @@
 		"libraryId": 95766700765602
 	},
 	{
-		"libraryId": 88690242425424,
 		"id": "user-round-stethoscope",
 		"title": "UserRoundStethoscope",
 		"assetId": 97971874670705,
 		"uri": "rbxassetid://97971874670705",
-		"contributors": "$extends:user-round, AdeboyeDN, jamiemlaw, ericfennis"
+		"contributors": "$extends:user-round, AdeboyeDN, jamiemlaw, ericfennis",
+		"libraryId": 88690242425424
 	},
 	{
-		"libraryId": 88076092311362,
 		"id": "user-round-stethoscope-fill",
 		"title": "UserRoundStethoscopeFill",
 		"assetId": 84264616469757,
 		"uri": "rbxassetid://84264616469757",
-		"contributors": "$extends:user-round, AdeboyeDN, jamiemlaw, ericfennis"
+		"contributors": "$extends:user-round, AdeboyeDN, jamiemlaw, ericfennis",
+		"libraryId": 88076092311362
 	},
 	{
 		"id": "user-round-x",
