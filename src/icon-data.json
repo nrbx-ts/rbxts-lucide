@@ -5240,6 +5240,22 @@
 		"libraryId": 88283490482981
 	},
 	{
+		"libraryId": 83759167945713,
+		"id": "calendar-rss",
+		"title": "CalendarRss",
+		"assetId": 134338360673796,
+		"uri": "rbxassetid://134338360673796",
+		"contributors": "$extends:calendar, jevail, karsa-mistmere, 37chengshan"
+	},
+	{
+		"libraryId": 109002577966959,
+		"id": "calendar-rss-fill",
+		"title": "CalendarRssFill",
+		"assetId": 82383823111755,
+		"uri": "rbxassetid://82383823111755",
+		"contributors": "$extends:calendar, jevail, karsa-mistmere, 37chengshan"
+	},
+	{
 		"id": "calendar-search",
 		"title": "CalendarSearch",
 		"assetId": 117992795470972,
@@ -5318,6 +5334,38 @@
 		"uri": "rbxassetid://126485305185494",
 		"contributors": "colebemis, ericfennis, jguddas, karsa-mistmere",
 		"libraryId": 134685592703210
+	},
+	{
+		"libraryId": 101576534547042,
+		"id": "camcorder",
+		"title": "Camcorder",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "HACENE-IHAB, karsa-mistmere"
+	},
+	{
+		"libraryId": 132469463151771,
+		"id": "camcorder-fill",
+		"title": "CamcorderFill",
+		"assetId": 108084976579129,
+		"uri": "rbxassetid://108084976579129",
+		"contributors": "HACENE-IHAB, karsa-mistmere"
+	},
+	{
+		"libraryId": 77480204685107,
+		"id": "camcorder-off",
+		"title": "CamcorderOff",
+		"assetId": 114516298656547,
+		"uri": "rbxassetid://114516298656547",
+		"contributors": "HACENE-IHAB, karsa-mistmere"
+	},
+	{
+		"libraryId": 76051534408006,
+		"id": "camcorder-off-fill",
+		"title": "CamcorderOffFill",
+		"assetId": 89796261468559,
+		"uri": "rbxassetid://89796261468559",
+		"contributors": "HACENE-IHAB, karsa-mistmere"
 	},
 	{
 		"id": "camera",
@@ -16654,6 +16702,22 @@
 		"uri": "rbxassetid://129354710276381",
 		"contributors": "colebemis, karsa-mistmere, ericfennis, jguddas",
 		"libraryId": 78887196882088
+	},
+	{
+		"libraryId": 126016113683668,
+		"id": "image-exclamation-point",
+		"title": "ImageExclamationPoint",
+		"assetId": 99544672085945,
+		"uri": "rbxassetid://99544672085945",
+		"contributors": "$extends:image, jguddas, 37chengshan"
+	},
+	{
+		"libraryId": 94572400842212,
+		"id": "image-exclamation-point-fill",
+		"title": "ImageExclamationPointFill",
+		"assetId": 115509580588349,
+		"uri": "rbxassetid://115509580588349",
+		"contributors": "$extends:image, jguddas, 37chengshan"
 	},
 	{
 		"id": "image-fill",
