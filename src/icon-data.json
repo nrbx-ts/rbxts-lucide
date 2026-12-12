@@ -3176,6 +3176,22 @@
 		"libraryId": 122176049034342
 	},
 	{
+		"libraryId": 74286400947961,
+		"id": "big-wave",
+		"title": "BigWave",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 119066051042641,
+		"id": "big-wave-fill",
+		"title": "BigWaveFill",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis"
+	},
+	{
 		"id": "bike",
 		"title": "Bike",
 		"assetId": 138609316152553,
@@ -16494,6 +16510,22 @@
 		"uri": "rbxassetid://100182720974427",
 		"contributors": "jguddas, karsa-mistmere, danielbayley, UsamaKhan, ajaxjiang96",
 		"libraryId": 114954210038881
+	},
+	{
+		"libraryId": 77468853647091,
+		"id": "house-crack-ground",
+		"title": "HouseCrackGround",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 102100689963015,
+		"id": "house-crack-ground-fill",
+		"title": "HouseCrackGroundFill",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis"
 	},
 	{
 		"id": "house-fill",
@@ -34518,6 +34550,22 @@
 		"uri": "rbxassetid://88183719985253",
 		"contributors": "colebemis, karsa-mistmere, ericfennis",
 		"libraryId": 79447931188479
+	},
+	{
+		"libraryId": 105572439350635,
+		"id": "volcano",
+		"title": "Volcano",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis, karsa-mistmere"
+	},
+	{
+		"libraryId": 84186966148179,
+		"id": "volcano-fill",
+		"title": "VolcanoFill",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "ericfennis, karsa-mistmere"
 	},
 	{
 		"id": "volleyball",
