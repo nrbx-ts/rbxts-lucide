@@ -7488,20 +7488,20 @@
 		"libraryId": 115970110703064
 	},
 	{
-		"libraryId": 104823772975825,
 		"id": "circle-dollar-sign-off",
 		"title": "CircleDollarSignOff",
 		"assetId": 114285599951332,
 		"uri": "rbxassetid://114285599951332",
-		"contributors": "felipeajzanetti"
+		"contributors": "felipeajzanetti",
+		"libraryId": 104823772975825
 	},
 	{
-		"libraryId": 117796004750393,
 		"id": "circle-dollar-sign-off-fill",
 		"title": "CircleDollarSignOffFill",
 		"assetId": 80090944543086,
 		"uri": "rbxassetid://80090944543086",
-		"contributors": "felipeajzanetti"
+		"contributors": "felipeajzanetti",
+		"libraryId": 117796004750393
 	},
 	{
 		"id": "circle-dot",
@@ -9160,20 +9160,20 @@
 		"libraryId": 94127795871005
 	},
 	{
-		"libraryId": 120501041757447,
 		"id": "clock-x",
 		"title": "ClockX",
 		"assetId": 86837262130471,
 		"uri": "rbxassetid://86837262130471",
-		"contributors": "$extends:clock, lafata-basso"
+		"contributors": "$extends:clock, lafata-basso",
+		"libraryId": 120501041757447
 	},
 	{
-		"libraryId": 74713225005196,
 		"id": "clock-x-fill",
 		"title": "ClockXFill",
 		"assetId": 112276213493872,
 		"uri": "rbxassetid://112276213493872",
-		"contributors": "$extends:clock, lafata-basso"
+		"contributors": "$extends:clock, lafata-basso",
+		"libraryId": 74713225005196
 	},
 	{
 		"id": "closed-caption",
@@ -11544,20 +11544,20 @@
 		"libraryId": 125329003745644
 	},
 	{
-		"libraryId": 121736202422279,
 		"id": "duck",
 		"title": "Duck",
 		"assetId": 81431322043114,
 		"uri": "rbxassetid://81431322043114",
-		"contributors": "rrod497, kemie"
+		"contributors": "rrod497, kemie",
+		"libraryId": 121736202422279
 	},
 	{
-		"libraryId": 133042024115310,
 		"id": "duck-fill",
 		"title": "DuckFill",
 		"assetId": 81357653632041,
 		"uri": "rbxassetid://81357653632041",
-		"contributors": "rrod497, kemie"
+		"contributors": "rrod497, kemie",
+		"libraryId": 133042024115310
 	},
 	{
 		"id": "dumbbell",
@@ -11694,6 +11694,22 @@
 		"uri": "rbxassetid://110922673488578",
 		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw",
 		"libraryId": 124477182938691
+	},
+	{
+		"libraryId": 111595549498957,
+		"id": "egg-crack",
+		"title": "EggCrack",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497"
+	},
+	{
+		"libraryId": 76045847410309,
+		"id": "egg-crack-fill",
+		"title": "EggCrackFill",
+		"assetId": 0,
+		"uri": "",
+		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497"
 	},
 	{
 		"id": "egg-fill",
@@ -15696,20 +15712,20 @@
 		"libraryId": 100482888977850
 	},
 	{
-		"libraryId": 119222256681069,
 		"id": "hammer-ball-peen",
 		"title": "HammerBallPeen",
 		"assetId": 116695897885606,
 		"uri": "rbxassetid://116695897885606",
-		"contributors": "ljzapata, karsa-mistmere"
+		"contributors": "ljzapata, karsa-mistmere",
+		"libraryId": 119222256681069
 	},
 	{
-		"libraryId": 70506856702999,
 		"id": "hammer-ball-peen-fill",
 		"title": "HammerBallPeenFill",
 		"assetId": 79875610827275,
 		"uri": "rbxassetid://79875610827275",
-		"contributors": "ljzapata, karsa-mistmere"
+		"contributors": "ljzapata, karsa-mistmere",
+		"libraryId": 70506856702999
 	},
 	{
 		"id": "hammer-fill",
@@ -17944,20 +17960,20 @@
 		"libraryId": 117053136754991
 	},
 	{
-		"libraryId": 88982595838487,
 		"id": "leather",
 		"title": "Leather",
 		"assetId": 73273445742178,
 		"uri": "rbxassetid://73273445742178",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 88982595838487
 	},
 	{
-		"libraryId": 111957768945581,
 		"id": "leather-fill",
 		"title": "LeatherFill",
 		"assetId": 94805828380363,
 		"uri": "rbxassetid://94805828380363",
-		"contributors": "karsa-mistmere"
+		"contributors": "karsa-mistmere",
+		"libraryId": 111957768945581
 	},
 	{
 		"id": "lectern",
@@ -27088,20 +27104,20 @@
 		"libraryId": 108042470437841
 	},
 	{
-		"libraryId": 81577178264297,
 		"id": "shield-arrow-right-enter",
 		"title": "ShieldArrowRightEnter",
 		"assetId": 136876564524467,
 		"uri": "rbxassetid://136876564524467",
-		"contributors": "$extends:shield, $extends:file-input, Carl-Lambert"
+		"contributors": "$extends:shield, $extends:file-input, Carl-Lambert",
+		"libraryId": 81577178264297
 	},
 	{
-		"libraryId": 83882735533366,
 		"id": "shield-arrow-right-enter-fill",
 		"title": "ShieldArrowRightEnterFill",
 		"assetId": 125999762218676,
 		"uri": "rbxassetid://125999762218676",
-		"contributors": "$extends:shield, $extends:file-input, Carl-Lambert"
+		"contributors": "$extends:shield, $extends:file-input, Carl-Lambert",
+		"libraryId": 83882735533366
 	},
 	{
 		"id": "shield-ban",
@@ -34984,20 +35000,20 @@
 		"libraryId": 118835210583556
 	},
 	{
-		"libraryId": 104911226032696,
 		"id": "wardrobe",
 		"title": "Wardrobe",
 		"assetId": 118194551818701,
 		"uri": "rbxassetid://118194551818701",
-		"contributors": "AJAyanbisi, danielbayley, karsa-mistmere"
+		"contributors": "AJAyanbisi, danielbayley, karsa-mistmere",
+		"libraryId": 104911226032696
 	},
 	{
-		"libraryId": 111036259869916,
 		"id": "wardrobe-fill",
 		"title": "WardrobeFill",
 		"assetId": 108355005569113,
 		"uri": "rbxassetid://108355005569113",
-		"contributors": "AJAyanbisi, danielbayley, karsa-mistmere"
+		"contributors": "AJAyanbisi, danielbayley, karsa-mistmere",
+		"libraryId": 111036259869916
 	},
 	{
 		"id": "warehouse",
