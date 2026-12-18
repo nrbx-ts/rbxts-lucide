@@ -11696,20 +11696,20 @@
 		"libraryId": 124477182938691
 	},
 	{
-		"libraryId": 111595549498957,
 		"id": "egg-crack",
 		"title": "EggCrack",
-		"assetId": 0,
-		"uri": "",
-		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497"
+		"assetId": 121481320932070,
+		"uri": "rbxassetid://121481320932070",
+		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497",
+		"libraryId": 111595549498957
 	},
 	{
-		"libraryId": 76045847410309,
 		"id": "egg-crack-fill",
 		"title": "EggCrackFill",
-		"assetId": 0,
-		"uri": "",
-		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497"
+		"assetId": 129575086511864,
+		"uri": "rbxassetid://129575086511864",
+		"contributors": "mittalyashu, Andreto, ericfennis, jamiemlaw, rrod497",
+		"libraryId": 76045847410309
 	},
 	{
 		"id": "egg-fill",
