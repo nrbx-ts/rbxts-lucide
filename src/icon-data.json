@@ -2256,6 +2256,22 @@
 		"libraryId": 92038490458538
 	},
 	{
+		"libraryId": 76531643773983,
+		"id": "badge-off",
+		"title": "BadgeOff",
+		"assetId": 89484160019399,
+		"uri": "rbxassetid://89484160019399",
+		"contributors": "ScarletBytesDev, ericfennis"
+	},
+	{
+		"libraryId": 113287374397475,
+		"id": "badge-off-fill",
+		"title": "BadgeOffFill",
+		"assetId": 137921787104052,
+		"uri": "rbxassetid://137921787104052",
+		"contributors": "ScarletBytesDev, ericfennis"
+	},
+	{
 		"id": "badge-percent",
 		"title": "BadgePercent",
 		"assetId": 84894379230060,
@@ -5104,6 +5120,38 @@
 		"libraryId": 103525894105979
 	},
 	{
+		"libraryId": 93468509804602,
+		"id": "calendar-day-first",
+		"title": "CalendarDayFirst",
+		"assetId": 74154612142530,
+		"uri": "rbxassetid://74154612142530",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 93145444771598,
+		"id": "calendar-day-first-fill",
+		"title": "CalendarDayFirstFill",
+		"assetId": 126801324739047,
+		"uri": "rbxassetid://126801324739047",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 75021208820806,
+		"id": "calendar-day-last",
+		"title": "CalendarDayLast",
+		"assetId": 126175329512830,
+		"uri": "rbxassetid://126175329512830",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 115969445409159,
+		"id": "calendar-day-last-fill",
+		"title": "CalendarDayLastFill",
+		"assetId": 116689111406397,
+		"uri": "rbxassetid://116689111406397",
+		"contributors": "ericfennis"
+	},
+	{
 		"id": "calendar-days",
 		"title": "CalendarDays",
 		"assetId": 86167859070396,
@@ -5118,6 +5166,22 @@
 		"uri": "rbxassetid://82496415643704",
 		"contributors": "karsa-mistmere, ericfennis",
 		"libraryId": 126239737968493
+	},
+	{
+		"libraryId": 107815686640405,
+		"id": "calendar-dot",
+		"title": "CalendarDot",
+		"assetId": 111593057410096,
+		"uri": "rbxassetid://111593057410096",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 136599356783631,
+		"id": "calendar-dot-fill",
+		"title": "CalendarDotFill",
+		"assetId": 115938249434111,
+		"uri": "rbxassetid://115938249434111",
+		"contributors": "ericfennis"
 	},
 	{
 		"id": "calendar-fill",
@@ -5576,6 +5640,22 @@
 		"libraryId": 76500513661125
 	},
 	{
+		"libraryId": 80045039983650,
+		"id": "car-plug",
+		"title": "CarPlug",
+		"assetId": 96364383841505,
+		"uri": "rbxassetid://96364383841505",
+		"contributors": "$extends:car"
+	},
+	{
+		"libraryId": 85252078165633,
+		"id": "car-plug-fill",
+		"title": "CarPlugFill",
+		"assetId": 121791919088697,
+		"uri": "rbxassetid://121791919088697",
+		"contributors": "$extends:car"
+	},
+	{
 		"id": "car-taxi-front",
 		"title": "CarTaxiFront",
 		"assetId": 108007765907929,
@@ -5590,6 +5670,22 @@
 		"uri": "rbxassetid://114845804610639",
 		"contributors": "danielbayley, karsa-mistmere",
 		"libraryId": 105175597900039
+	},
+	{
+		"libraryId": 128013135431105,
+		"id": "car-zap",
+		"title": "CarZap",
+		"assetId": 122452639727475,
+		"uri": "rbxassetid://122452639727475",
+		"contributors": "$extends:car"
+	},
+	{
+		"libraryId": 77337919159115,
+		"id": "car-zap-fill",
+		"title": "CarZapFill",
+		"assetId": 100145290058504,
+		"uri": "rbxassetid://100145290058504",
+		"contributors": "$extends:car"
 	},
 	{
 		"id": "caravan",
@@ -17576,36 +17672,36 @@
 		"libraryId": 102746332515807
 	},
 	{
-		"libraryId": 92889427039218,
 		"id": "laptop-minimal-off",
 		"title": "LaptopMinimalOff",
 		"assetId": 124721180959245,
 		"uri": "rbxassetid://124721180959245",
-		"contributors": "$extends:laptop-minimal, AntoninKadrmas"
+		"contributors": "$extends:laptop-minimal, AntoninKadrmas",
+		"libraryId": 92889427039218
 	},
 	{
-		"libraryId": 103867705587388,
 		"id": "laptop-minimal-off-fill",
 		"title": "LaptopMinimalOffFill",
 		"assetId": 86128523700838,
 		"uri": "rbxassetid://86128523700838",
-		"contributors": "$extends:laptop-minimal, AntoninKadrmas"
+		"contributors": "$extends:laptop-minimal, AntoninKadrmas",
+		"libraryId": 103867705587388
 	},
 	{
-		"libraryId": 110190921496543,
 		"id": "laptop-minimal-x",
 		"title": "LaptopMinimalX",
 		"assetId": 102504436654806,
 		"uri": "rbxassetid://102504436654806",
-		"contributors": "$extends:laptop-minimal, AntoninKadrmas"
+		"contributors": "$extends:laptop-minimal, AntoninKadrmas",
+		"libraryId": 110190921496543
 	},
 	{
-		"libraryId": 96299618473751,
 		"id": "laptop-minimal-x-fill",
 		"title": "LaptopMinimalXFill",
 		"assetId": 126421427155053,
 		"uri": "rbxassetid://126421427155053",
-		"contributors": "$extends:laptop-minimal, AntoninKadrmas"
+		"contributors": "$extends:laptop-minimal, AntoninKadrmas",
+		"libraryId": 96299618473751
 	},
 	{
 		"id": "laser",
@@ -18008,20 +18104,20 @@
 		"libraryId": 111957768945581
 	},
 	{
-		"libraryId": 98272880689746,
 		"id": "leather-off",
 		"title": "LeatherOff",
 		"assetId": 111745499883125,
 		"uri": "rbxassetid://111745499883125",
-		"contributors": "karsa-mistmere, ScarletBytesDev"
+		"contributors": "karsa-mistmere, ScarletBytesDev",
+		"libraryId": 98272880689746
 	},
 	{
-		"libraryId": 84012053798276,
 		"id": "leather-off-fill",
 		"title": "LeatherOffFill",
 		"assetId": 123010836263520,
 		"uri": "rbxassetid://123010836263520",
-		"contributors": "karsa-mistmere, ScarletBytesDev"
+		"contributors": "karsa-mistmere, ScarletBytesDev",
+		"libraryId": 84012053798276
 	},
 	{
 		"id": "lectern",
@@ -23304,20 +23400,20 @@
 		"libraryId": 93813044987479
 	},
 	{
-		"libraryId": 119763505011829,
 		"id": "parallelogram",
 		"title": "Parallelogram",
 		"assetId": 99997775129984,
 		"uri": "rbxassetid://99997775129984",
-		"contributors": "karsa-mistmere, lt25106"
+		"contributors": "karsa-mistmere, lt25106",
+		"libraryId": 119763505011829
 	},
 	{
-		"libraryId": 83080932199212,
 		"id": "parallelogram-fill",
 		"title": "ParallelogramFill",
 		"assetId": 93112540932482,
 		"uri": "rbxassetid://93112540932482",
-		"contributors": "karsa-mistmere, lt25106"
+		"contributors": "karsa-mistmere, lt25106",
+		"libraryId": 83080932199212
 	},
 	{
 		"id": "parasol",
@@ -26776,20 +26872,20 @@
 		"libraryId": 92801321997015
 	},
 	{
-		"libraryId": 140633242671735,
 		"id": "search-plus",
 		"title": "SearchPlus",
 		"assetId": 73838928718551,
 		"uri": "rbxassetid://73838928718551",
-		"contributors": "$extends:search, akijakya"
+		"contributors": "$extends:search, akijakya",
+		"libraryId": 140633242671735
 	},
 	{
-		"libraryId": 114034862259776,
 		"id": "search-plus-fill",
 		"title": "SearchPlusFill",
 		"assetId": 90444603728740,
 		"uri": "rbxassetid://90444603728740",
-		"contributors": "$extends:search, akijakya"
+		"contributors": "$extends:search, akijakya",
+		"libraryId": 114034862259776
 	},
 	{
 		"id": "search-slash",
@@ -31968,6 +32064,22 @@
 		"libraryId": 129924691741749
 	},
 	{
+		"libraryId": 120809932703030,
+		"id": "tag-cog",
+		"title": "TagCog",
+		"assetId": 80253998523905,
+		"uri": "rbxassetid://80253998523905",
+		"contributors": "ericfennis"
+	},
+	{
+		"libraryId": 83512426479831,
+		"id": "tag-cog-fill",
+		"title": "TagCogFill",
+		"assetId": 80014253380231,
+		"uri": "rbxassetid://80014253380231",
+		"contributors": "ericfennis"
+	},
+	{
 		"id": "tag-fill",
 		"title": "TagFill",
 		"assetId": 71738907960557,
@@ -33966,6 +34078,22 @@
 		"uri": "rbxassetid://113874982287571",
 		"contributors": "colebemis, csandman, ericfennis, karsa-mistmere",
 		"libraryId": 100221998936476
+	},
+	{
+		"libraryId": 79107308569680,
+		"id": "user-clock",
+		"title": "UserClock",
+		"assetId": 108852380538018,
+		"uri": "rbxassetid://108852380538018",
+		"contributors": "$extends:user"
+	},
+	{
+		"libraryId": 129647047615423,
+		"id": "user-clock-fill",
+		"title": "UserClockFill",
+		"assetId": 114044325039308,
+		"uri": "rbxassetid://114044325039308",
+		"contributors": "$extends:user"
 	},
 	{
 		"id": "user-cog",
