@@ -2256,20 +2256,20 @@
 		"libraryId": 92038490458538
 	},
 	{
-		"libraryId": 76531643773983,
 		"id": "badge-off",
 		"title": "BadgeOff",
 		"assetId": 89484160019399,
 		"uri": "rbxassetid://89484160019399",
-		"contributors": "ScarletBytesDev, ericfennis"
+		"contributors": "ScarletBytesDev, ericfennis",
+		"libraryId": 76531643773983
 	},
 	{
-		"libraryId": 113287374397475,
 		"id": "badge-off-fill",
 		"title": "BadgeOffFill",
 		"assetId": 137921787104052,
 		"uri": "rbxassetid://137921787104052",
-		"contributors": "ScarletBytesDev, ericfennis"
+		"contributors": "ScarletBytesDev, ericfennis",
+		"libraryId": 113287374397475
 	},
 	{
 		"id": "badge-percent",
@@ -5120,36 +5120,36 @@
 		"libraryId": 103525894105979
 	},
 	{
-		"libraryId": 93468509804602,
 		"id": "calendar-day-first",
 		"title": "CalendarDayFirst",
 		"assetId": 74154612142530,
 		"uri": "rbxassetid://74154612142530",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 93468509804602
 	},
 	{
-		"libraryId": 93145444771598,
 		"id": "calendar-day-first-fill",
 		"title": "CalendarDayFirstFill",
 		"assetId": 126801324739047,
 		"uri": "rbxassetid://126801324739047",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 93145444771598
 	},
 	{
-		"libraryId": 75021208820806,
 		"id": "calendar-day-last",
 		"title": "CalendarDayLast",
 		"assetId": 126175329512830,
 		"uri": "rbxassetid://126175329512830",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 75021208820806
 	},
 	{
-		"libraryId": 115969445409159,
 		"id": "calendar-day-last-fill",
 		"title": "CalendarDayLastFill",
 		"assetId": 116689111406397,
 		"uri": "rbxassetid://116689111406397",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 115969445409159
 	},
 	{
 		"id": "calendar-days",
@@ -5168,20 +5168,20 @@
 		"libraryId": 126239737968493
 	},
 	{
-		"libraryId": 107815686640405,
 		"id": "calendar-dot",
 		"title": "CalendarDot",
 		"assetId": 111593057410096,
 		"uri": "rbxassetid://111593057410096",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 107815686640405
 	},
 	{
-		"libraryId": 136599356783631,
 		"id": "calendar-dot-fill",
 		"title": "CalendarDotFill",
 		"assetId": 115938249434111,
 		"uri": "rbxassetid://115938249434111",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 136599356783631
 	},
 	{
 		"id": "calendar-fill",
@@ -5640,20 +5640,20 @@
 		"libraryId": 76500513661125
 	},
 	{
-		"libraryId": 80045039983650,
 		"id": "car-plug",
 		"title": "CarPlug",
 		"assetId": 96364383841505,
 		"uri": "rbxassetid://96364383841505",
-		"contributors": "$extends:car"
+		"contributors": "$extends:car",
+		"libraryId": 80045039983650
 	},
 	{
-		"libraryId": 85252078165633,
 		"id": "car-plug-fill",
 		"title": "CarPlugFill",
 		"assetId": 121791919088697,
 		"uri": "rbxassetid://121791919088697",
-		"contributors": "$extends:car"
+		"contributors": "$extends:car",
+		"libraryId": 85252078165633
 	},
 	{
 		"id": "car-taxi-front",
@@ -5672,20 +5672,20 @@
 		"libraryId": 105175597900039
 	},
 	{
-		"libraryId": 128013135431105,
 		"id": "car-zap",
 		"title": "CarZap",
 		"assetId": 122452639727475,
 		"uri": "rbxassetid://122452639727475",
-		"contributors": "$extends:car"
+		"contributors": "$extends:car",
+		"libraryId": 128013135431105
 	},
 	{
-		"libraryId": 77337919159115,
 		"id": "car-zap-fill",
 		"title": "CarZapFill",
 		"assetId": 100145290058504,
 		"uri": "rbxassetid://100145290058504",
-		"contributors": "$extends:car"
+		"contributors": "$extends:car",
+		"libraryId": 77337919159115
 	},
 	{
 		"id": "caravan",
@@ -32064,20 +32064,20 @@
 		"libraryId": 129924691741749
 	},
 	{
-		"libraryId": 120809932703030,
 		"id": "tag-cog",
 		"title": "TagCog",
 		"assetId": 80253998523905,
 		"uri": "rbxassetid://80253998523905",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 120809932703030
 	},
 	{
-		"libraryId": 83512426479831,
 		"id": "tag-cog-fill",
 		"title": "TagCogFill",
 		"assetId": 80014253380231,
 		"uri": "rbxassetid://80014253380231",
-		"contributors": "ericfennis"
+		"contributors": "ericfennis",
+		"libraryId": 83512426479831
 	},
 	{
 		"id": "tag-fill",
@@ -34080,20 +34080,20 @@
 		"libraryId": 100221998936476
 	},
 	{
-		"libraryId": 79107308569680,
 		"id": "user-clock",
 		"title": "UserClock",
 		"assetId": 108852380538018,
 		"uri": "rbxassetid://108852380538018",
-		"contributors": "$extends:user"
+		"contributors": "$extends:user",
+		"libraryId": 79107308569680
 	},
 	{
-		"libraryId": 129647047615423,
 		"id": "user-clock-fill",
 		"title": "UserClockFill",
 		"assetId": 114044325039308,
 		"uri": "rbxassetid://114044325039308",
-		"contributors": "$extends:user"
+		"contributors": "$extends:user",
+		"libraryId": 129647047615423
 	},
 	{
 		"id": "user-cog",
