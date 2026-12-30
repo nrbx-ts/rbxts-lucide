@@ -33368,6 +33368,22 @@
 		"libraryId": 85110084215217
 	},
 	{
+		"libraryId": 85184227022015,
+		"id": "trash-rotate-ccw",
+		"title": "TrashRotateCcw",
+		"assetId": 109381384290590,
+		"uri": "rbxassetid://109381384290590",
+		"contributors": "$extends:trash, michaelsogos"
+	},
+	{
+		"libraryId": 72392986697101,
+		"id": "trash-rotate-ccw-fill",
+		"title": "TrashRotateCcwFill",
+		"assetId": 91906948052458,
+		"uri": "rbxassetid://91906948052458",
+		"contributors": "$extends:trash, michaelsogos"
+	},
+	{
 		"id": "tree-deciduous",
 		"title": "TreeDeciduous",
 		"assetId": 130265074441828,
@@ -34616,6 +34632,22 @@
 		"libraryId": 94117153781645
 	},
 	{
+		"libraryId": 119999212156129,
+		"id": "users-plus",
+		"title": "UsersPlus",
+		"assetId": 111773027226790,
+		"uri": "rbxassetid://111773027226790",
+		"contributors": "$extends:users"
+	},
+	{
+		"libraryId": 85544787077491,
+		"id": "users-plus-fill",
+		"title": "UsersPlusFill",
+		"assetId": 106926274304146,
+		"uri": "rbxassetid://106926274304146",
+		"contributors": "$extends:users"
+	},
+	{
 		"id": "users-round",
 		"title": "UsersRound",
 		"assetId": 113466952639742,
@@ -34646,6 +34678,22 @@
 		"uri": "rbxassetid://122063037941347",
 		"contributors": "karsa-mistmere",
 		"libraryId": 88156968206798
+	},
+	{
+		"libraryId": 129854256360208,
+		"id": "users-round-plus",
+		"title": "UsersRoundPlus",
+		"assetId": 98089639810507,
+		"uri": "rbxassetid://98089639810507",
+		"contributors": "$extends:users-round, b-at-neu"
+	},
+	{
+		"libraryId": 84332082629123,
+		"id": "users-round-plus-fill",
+		"title": "UsersRoundPlusFill",
+		"assetId": 124817334745084,
+		"uri": "rbxassetid://124817334745084",
+		"contributors": "$extends:users-round, b-at-neu"
 	},
 	{
 		"id": "utensils",
